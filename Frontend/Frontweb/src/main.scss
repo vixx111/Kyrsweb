@@ -1,0 +1,146 @@
+// Import Google Fonts
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital@1&display=swap');
+
+// Variables
+$primary-color: #000;
+$secondary-color: #fff;
+$text-color: #333;
+$text-light: #666;
+$text-muted: #999;
+$border-color: #e0e0e0;
+$transition: all 0.3s ease;
+
+// Mixins
+@mixin container {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 21px;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// Reset
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  color: $text-color;
+  line-height: 1.6;
+  overflow-x: hidden;
+  background: #fff;
+}
+
+// Container
+.container {
+  @include container;
+}
+
+// Buttons
+.btn-outline {
+  display: inline-block;
+  padding: 15px 40px;
+  border: 2px solid $primary-color;
+  color: $primary-color;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: $transition;
+  cursor: pointer;
+  background: transparent;
+
+  &:hover {
+    background: $primary-color;
+    color: $secondary-color;
+  }
+}
+
+.btn-outline-dark {
+  display: inline-block;
+  padding: 15px 40px;
+  border: 2px solid $primary-color;
+  background: $primary-color;
+  color: $secondary-color;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: $transition;
+  cursor: pointer;
+
+  &:hover {
+    background: transparent;
+    color: $primary-color;
+  }
+}
+
+// Typography
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: 1.2;
+  color: $text-color;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: $transition;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+// Utility classes
+.text-center {
+  text-align: center;
+}
+
+.mb-0 { margin-bottom: 0; }
+.mt-0 { margin-top: 0; }
+.mb-1 { margin-bottom: 1rem; }
+.mt-1 { margin-top: 1rem; }
+.mb-2 { margin-bottom: 2rem; }
+.mt-2 { margin-top: 2rem; }
+
+// Responsive utilities
+@media (max-width: 1200px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 968px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 12px;
+  }
+}
